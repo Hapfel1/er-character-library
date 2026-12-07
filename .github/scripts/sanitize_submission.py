@@ -22,16 +22,50 @@ MAX_METADATA_BYTES = 256 * 1024
 MAX_IMAGE_BYTES = 15 * 1024 * 1024
 MAX_EDGE = 3840
 ID_RE = re.compile(r"^character_\d{3,}$")
-STAT_KEYS = (
-    "vigor",
-    "mind",
-    "endurance",
-    "strength",
-    "dexterity",
-    "intelligence",
-    "faith",
-    "arcane",
-)
+STAT_KEYS = {
+    "er": (
+        "vigor",
+        "mind",
+        "endurance",
+        "strength",
+        "dexterity",
+        "intelligence",
+        "faith",
+        "arcane",
+    ),
+    "ds1": (
+        "vitality",
+        "attunement",
+        "endurance",
+        "strength",
+        "dexterity",
+        "resistance",
+        "intelligence",
+        "faith",
+    ),
+    "ds2": (
+        "vigor",
+        "endurance",
+        "vitality",
+        "attunement",
+        "strength",
+        "dexterity",
+        "adaptability",
+        "intelligence",
+        "faith",
+    ),
+    "ds3": (
+        "vigor",
+        "attunement",
+        "endurance",
+        "vitality",
+        "strength",
+        "dexterity",
+        "intelligence",
+        "faith",
+        "luck",
+    ),
+}
 INT_FIELDS = {
     "level": 1000,
     "max_hp": 100_000,
@@ -66,7 +100,7 @@ def _str(value, limit: int) -> str:
     return cleaned[:limit]
 
 
-def clean_metadata(raw: dict) -> dict:
+def clean_metadata(raw: dict, game: str = "er") -> dict:
     out: dict = {}
     for key, limit in STR_FIELDS.items():
         if key in raw:
@@ -76,7 +110,7 @@ def clean_metadata(raw: dict) -> dict:
             out[key] = _int(raw[key], limit)
     stats = raw.get("stats")
     if isinstance(stats, dict):
-        out["stats"] = {k: _int(stats.get(k), 99) for k in STAT_KEYS}
+        out["stats"] = {k: _int(stats.get(k), 99) for k in STAT_KEYS[game]}
     equipment = raw.get("equipment")
     if isinstance(equipment, dict):
         eq = {}
