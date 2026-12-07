@@ -7,8 +7,11 @@ on:
 jobs:
   process-submission:
     # Only the act of adding `approved` starts processing; adding any other
-    # label to an approved issue does not submit it a second time.
-    if: github.event.label.name == 'approved'
+    # label to an approved issue does not submit it a second time. Drop-box
+    # issues are published by dropbox-review.yml.
+    if: >-
+      github.event.label.name == 'approved' &&
+      !contains(github.event.issue.labels.*.name, 'dropbox')
     runs-on: ubuntu-latest
     
     permissions:
