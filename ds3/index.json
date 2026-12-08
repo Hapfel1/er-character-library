@@ -1,4 +1,41 @@
 {
   "version": "1.0",
-  "characters": []
+  "characters": [
+    {
+      "id": "character_000",
+      "name": "Satan",
+      "author": "Hapfel",
+      "description": "Old Man",
+      "tags": [],
+      "file_url": "characters/character_000.ds3c",
+      "metadata_url": "metadata/character_000.json",
+      "screenshots": {
+        "face_url": "screenshots/face/character_000.jpg",
+        "body_url": "screenshots/body/character_000.jpg",
+        "thumbnail_url": "screenshots/thumbs/character_000.jpg"
+      },
+      "submitted_by": "Hapfel",
+      "submitted_at": "2026-12-08T23:51:41.749314+00:00",
+      "downloads": 0,
+      "likes": 0,
+      "level": 110,
+      "class": "Deprived",
+      "body_type": "Type A",
+      "stats": {
+        "vigor": 40,
+        "attunement": 35,
+        "endurance": 14,
+        "vitality": 10,
+        "strength": 10,
+        "dexterity": 10,
+        "intelligence": 10,
+        "faith": 60,
+        "luck": 10
+      },
+      "ng_plus": 1,
+      "playtime": "50h 00m",
+      "playtime_seconds": 180041
+    }
+  ],
+  "last_updated": "2026-12-08T23:51:41.749338+00:00"
 }

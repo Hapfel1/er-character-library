@@ -1,0 +1,26 @@
+{
+  "class": "Deprived",
+  "body_type": "Type A",
+  "playtime": "50h 00m",
+  "level": 110,
+  "playtime_seconds": 180041,
+  "ng_plus": 1,
+  "stats": {
+    "vigor": 40,
+    "attunement": 35,
+    "endurance": 14,
+    "vitality": 10,
+    "strength": 10,
+    "dexterity": 10,
+    "intelligence": 10,
+    "faith": 60,
+    "luck": 10
+  },
+  "author": "Hapfel",
+  "submitted_by": "Hapfel",
+  "screenshots": {
+    "face_url": "screenshots/face/character_000.jpg",
+    "body_url": "screenshots/body/character_000.jpg",
+    "thumbnail_url": "screenshots/thumbs/character_000.jpg"
+  }
+}
