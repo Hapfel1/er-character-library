@@ -1,0 +1,25 @@
+{
+  "class": "Pyromancer",
+  "body_type": "Type B",
+  "playtime": "35h 33m",
+  "level": 130,
+  "playtime_seconds": 128003,
+  "ng_plus": 2,
+  "stats": {
+    "vitality": 46,
+    "attunement": 19,
+    "endurance": 40,
+    "strength": 16,
+    "dexterity": 40,
+    "resistance": 12,
+    "intelligence": 15,
+    "faith": 25
+  },
+  "author": "Hapfel",
+  "submitted_by": "Hapfel",
+  "screenshots": {
+    "face_url": "screenshots/face/character_000.jpg",
+    "body_url": "screenshots/body/character_000.jpg",
+    "thumbnail_url": "screenshots/thumbs/character_000.jpg"
+  }
+}
