@@ -1,0 +1,25 @@
+{
+  "class": "Swordsman",
+  "playtime": "15h 15m",
+  "level": 118,
+  "playtime_seconds": 54900,
+  "ng_plus": 0,
+  "stats": {
+    "vigor": 35,
+    "endurance": 18,
+    "vitality": 10,
+    "attunement": 6,
+    "strength": 48,
+    "dexterity": 10,
+    "adaptability": 32,
+    "intelligence": 7,
+    "faith": 5
+  },
+  "author": "Hapfel",
+  "submitted_by": "Hapfel",
+  "screenshots": {
+    "face_url": "screenshots/face/character_000.jpg",
+    "body_url": "screenshots/body/character_000.jpg",
+    "thumbnail_url": "screenshots/thumbs/character_000.jpg"
+  }
+}

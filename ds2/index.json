@@ -1,4 +1,40 @@
 {
   "version": "1.0",
-  "characters": []
+  "characters": [
+    {
+      "id": "character_000",
+      "name": "Hapfel",
+      "author": "Hapfel",
+      "description": "OC from the creator of the tool",
+      "tags": [],
+      "file_url": "characters/character_000.ds2c",
+      "metadata_url": "metadata/character_000.json",
+      "screenshots": {
+        "face_url": "screenshots/face/character_000.jpg",
+        "body_url": "screenshots/body/character_000.jpg",
+        "thumbnail_url": "screenshots/thumbs/character_000.jpg"
+      },
+      "submitted_by": "Hapfel",
+      "submitted_at": "2026-12-08T23:04:21.453011+00:00",
+      "downloads": 0,
+      "likes": 0,
+      "level": 118,
+      "class": "Swordsman",
+      "stats": {
+        "vigor": 35,
+        "endurance": 18,
+        "vitality": 10,
+        "attunement": 6,
+        "strength": 48,
+        "dexterity": 10,
+        "adaptability": 32,
+        "intelligence": 7,
+        "faith": 5
+      },
+      "ng_plus": 0,
+      "playtime": "15h 15m",
+      "playtime_seconds": 54900
+    }
+  ],
+  "last_updated": "2026-12-08T23:04:21.453035+00:00"
 }
