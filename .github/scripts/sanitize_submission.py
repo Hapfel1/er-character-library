@@ -121,6 +121,10 @@ def clean_metadata(raw: dict, game: str = "er") -> dict:
                     "name": _str(item.get("name"), 80),
                 }
         out["equipment"] = eq
+    mods = raw.get("mods")
+    if isinstance(mods, list):
+        names = [_str(m, 40).strip() for m in mods[:8]]
+        out["mods"] = [m for m in names if m]
     if "has_dlc" in raw:
         out["has_dlc"] = raw["has_dlc"] is True
     mod = raw.get("mod_info") or raw.get("overhaul_mod")

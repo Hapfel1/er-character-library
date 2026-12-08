@@ -469,6 +469,7 @@ jobs:
                   playtime: metadata.playtime || 'Unknown',
                   playtime_seconds: metadata.playtime_seconds || 0,
                   has_dlc: metadata.has_dlc || false,
+                  mods: metadata.mods || [],
                   equipment: metadata.equipment || {},
                   requires_mod: metadata.requires_mod || false,
                   mod_info: metadata.mod_info || null
