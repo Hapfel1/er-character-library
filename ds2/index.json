@@ -33,7 +33,10 @@
       },
       "ng_plus": 0,
       "playtime": "15h 15m",
-      "playtime_seconds": 54900
+      "playtime_seconds": 54900,
+      "mods": [
+        "Seamless Co-op"
+      ]
     }
   ],
   "last_updated": "2026-12-08T23:04:21.453035+00:00"

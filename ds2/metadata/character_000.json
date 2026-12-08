@@ -21,5 +21,8 @@
     "face_url": "screenshots/face/character_000.jpg",
     "body_url": "screenshots/body/character_000.jpg",
     "thumbnail_url": "screenshots/thumbs/character_000.jpg"
-  }
+  },
+  "mods": [
+    "Seamless Co-op"
+  ]
 }
