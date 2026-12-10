@@ -37,5 +37,62 @@
       "playtime_seconds": 180041
     }
   ],
-  "last_updated": "2026-12-08T23:51:41.749338+00:00"
+  "last_updated": "2026-12-08T23:51:41.749338+00:00",
+  "official": [
+    {
+      "id": "character_9000",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Base Game",
+      "author": "Hapfel",
+      "description": "Every item of the edition's item lots and shops, one of each, and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%"
+      ],
+      "file_url": "official/official_ds3_base.ds3c",
+      "variants": {
+        "alive": "official/official_ds3_base_alive.ds3c"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds3/presets/preset_000/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds3/presets/preset_000/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items": 881,
+        "Bonfires lit": 58,
+        "Bosses": 19
+      },
+      "body_type_id": 1
+    },
+    {
+      "id": "character_9001",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Ashes of Ariandel + The Ringed City",
+      "author": "Hapfel",
+      "description": "Every item of the edition's item lots and shops, one of each, and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%",
+        "dlc"
+      ],
+      "file_url": "official/official_ds3_dlc.ds3c",
+      "variants": {
+        "alive": "official/official_ds3_dlc_alive.ds3c"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds3/presets/preset_000/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds3/presets/preset_000/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items": 993,
+        "Bonfires lit": 78,
+        "Bosses": 25
+      },
+      "body_type_id": 1
+    }
+  ]
 }

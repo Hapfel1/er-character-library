@@ -36,5 +36,34 @@
       "playtime_seconds": 128003
     }
   ],
-  "last_updated": "2026-12-08T23:18:55.114607+00:00"
+  "last_updated": "2026-12-08T23:18:55.114607+00:00",
+  "official": [
+    {
+      "id": "character_9000",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Remastered",
+      "author": "Hapfel",
+      "description": "Every item of a full playthrough and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%"
+      ],
+      "file_url": "official/official_dsr.dsrc",
+      "variants": {
+        "alive": "official/official_dsr_alive.dsrc"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds1/presets/preset_000/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds1/presets/preset_000/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items added": 239,
+        "Bonfires lit": 44,
+        "Bosses": 26
+      },
+      "body_type_id": 0
+    }
+  ]
 }

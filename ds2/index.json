@@ -39,5 +39,33 @@
       ]
     }
   ],
-  "last_updated": "2026-12-08T23:04:21.453035+00:00"
+  "last_updated": "2026-12-08T23:04:21.453035+00:00",
+  "official": [
+    {
+      "id": "character_9000",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Scholar of the First Sin",
+      "author": "Hapfel",
+      "description": "Every item of a first playthrough and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%"
+      ],
+      "file_url": "official/official_ds2.ds2c",
+      "variants": {
+        "alive": "official/official_ds2_alive.ds2c"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds2/presets/preset_000/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/ds2/presets/preset_000/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items": 966,
+        "Bosses": 41
+      },
+      "body_type_id": 1
+    }
+  ]
 }

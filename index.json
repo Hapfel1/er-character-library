@@ -1529,5 +1529,64 @@
       "requires_mod": false,
       "mod_info": null
     }
+  ],
+  "official": [
+    {
+      "id": "character_9000",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Base Game",
+      "author": "Hapfel",
+      "description": "Every item and site of grace of a full playthrough. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%"
+      ],
+      "erc_url": "official/official_er_base.erc",
+      "variants": {
+        "alive": "official/official_er_base_alive.erc"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items": 1939,
+        "Sites of grace": 305,
+        "Bosses": 165
+      },
+      "has_dlc": false,
+      "body_type_id": 1
+    },
+    {
+      "id": "character_9001",
+      "official": true,
+      "name": "Official 100% Character",
+      "edition": "Shadow of the Erdtree",
+      "author": "Hapfel",
+      "description": "Every item and site of grace of a full playthrough. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "tags": [
+        "official",
+        "100%",
+        "dlc"
+      ],
+      "erc_url": "official/official_er_dlc.erc",
+      "variants": {
+        "alive": "official/official_er_dlc_alive.erc"
+      },
+      "screenshots": {
+        "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/face.png",
+        "body_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/body.png"
+      },
+      "created_at": "2026-12-10T00:00:00Z",
+      "contents": {
+        "Items": 2461,
+        "Sites of grace": 410,
+        "Bosses": 207
+      },
+      "has_dlc": true,
+      "body_type_id": 1
+    }
   ]
 }
