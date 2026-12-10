@@ -44,7 +44,7 @@
       "name": "Official 100% Character",
       "edition": "Remastered",
       "author": "Hapfel",
-      "description": "Every item of a full playthrough and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item from a full playthrough, Artorias of the Abyss included, and every bonfire. With bosses alive, what the bosses drop is missing.",
       "tags": [
         "official",
         "100%"
@@ -59,7 +59,7 @@
       },
       "created_at": "2026-12-10T00:00:00Z",
       "contents": {
-        "Items added": 239,
+        "Items": 239,
         "Bonfires lit": 44,
         "Bosses": 26
       },

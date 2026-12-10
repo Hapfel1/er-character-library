@@ -1537,7 +1537,7 @@
       "name": "Official 100% Character",
       "edition": "Base Game",
       "author": "Hapfel",
-      "description": "Every item and site of grace of a full playthrough. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item from the base game, one of each, and every site of grace. With bosses alive, anything a boss gives you, like remembrances and Great Runes, is missing until you beat it.",
       "tags": [
         "official",
         "100%"
@@ -1565,7 +1565,7 @@
       "name": "Official 100% Character",
       "edition": "Shadow of the Erdtree",
       "author": "Hapfel",
-      "description": "Every item and site of grace of a full playthrough. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item from the base game and Shadow of the Erdtree, one of each, and every site of grace in both. Needs the DLC. With bosses alive, anything a boss gives you is missing until you beat it.",
       "tags": [
         "official",
         "100%",

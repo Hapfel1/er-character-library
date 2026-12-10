@@ -45,7 +45,7 @@
       "name": "Official 100% Character",
       "edition": "Base Game",
       "author": "Hapfel",
-      "description": "Every item of the edition's item lots and shops, one of each, and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item from the base game, one of each, and every bonfire. With bosses alive, boss souls and boss rewards are missing and the bonfires past each boss stay unlit.",
       "tags": [
         "official",
         "100%"
@@ -72,7 +72,7 @@
       "name": "Official 100% Character",
       "edition": "Ashes of Ariandel + The Ringed City",
       "author": "Hapfel",
-      "description": "Every item of the edition's item lots and shops, one of each, and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item from the base game, Ashes of Ariandel and The Ringed City, one of each, and every bonfire. Needs both DLCs. With bosses alive, boss souls and boss rewards are missing and the bonfires past each boss stay unlit.",
       "tags": [
         "official",
         "100%",

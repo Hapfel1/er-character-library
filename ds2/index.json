@@ -47,7 +47,7 @@
       "name": "Official 100% Character",
       "edition": "Scholar of the First Sin",
       "author": "Hapfel",
-      "description": "Every item of a first playthrough and every bonfire. Name, class, appearance, body type, attributes and boss state are picked on import. Bosses defeated: every boss of the edition, including the final one. Bosses alive: items the bosses give are left out.",
+      "description": "Every item you can get in a first playthrough, and every bonfire. With bosses alive, boss souls are missing and the bonfires behind bosses stay unlit.",
       "tags": [
         "official",
         "100%"
