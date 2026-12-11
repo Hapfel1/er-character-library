@@ -1544,7 +1544,8 @@
       ],
       "erc_url": "official/official_er_base.erc",
       "variants": {
-        "alive": "official/official_er_base_alive.erc"
+        "alive": "official/official_er_base_alive.erc",
+        "preburn": "official/official_er_base_preburn.erc"
       },
       "screenshots": {
         "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/face.png",
@@ -1573,7 +1574,8 @@
       ],
       "erc_url": "official/official_er_dlc.erc",
       "variants": {
-        "alive": "official/official_er_dlc_alive.erc"
+        "alive": "official/official_er_dlc_alive.erc",
+        "preburn": "official/official_er_dlc_preburn.erc"
       },
       "screenshots": {
         "face_url": "https://raw.githubusercontent.com/Hapfel1/er-character-presets/main/presets/preset_006/face.png",
