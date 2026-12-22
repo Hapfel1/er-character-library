@@ -1,0 +1,27 @@
+{
+  "class": "Knight",
+  "body_type": "Type B",
+  "playtime": "0h 21m",
+  "level": 9,
+  "playtime_seconds": 1277,
+  "ng_plus": 0,
+  "stats": {
+    "vigor": 12,
+    "attunement": 10,
+    "endurance": 11,
+    "vitality": 15,
+    "strength": 13,
+    "dexterity": 12,
+    "intelligence": 9,
+    "faith": 9,
+    "luck": 7
+  },
+  "mods": [],
+  "author": "Me",
+  "submitted_by": "Me",
+  "screenshots": {
+    "face_url": "screenshots/face/character_001.jpg",
+    "body_url": "screenshots/body/character_001.jpg",
+    "thumbnail_url": "screenshots/thumbs/character_001.jpg"
+  }
+}

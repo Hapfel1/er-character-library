@@ -35,9 +35,45 @@
       "ng_plus": 1,
       "playtime": "50h 00m",
       "playtime_seconds": 180041
+    },
+    {
+      "id": "character_001",
+      "name": "Bannannas",
+      "author": "Me",
+      "description": "Knight, WL 0 \nall rings and weapons, max inventory pvp ready",
+      "tags": [],
+      "file_url": "characters/character_001.ds3c",
+      "metadata_url": "metadata/character_001.json",
+      "screenshots": {
+        "face_url": "screenshots/face/character_001.jpg",
+        "body_url": "screenshots/body/character_001.jpg",
+        "thumbnail_url": "screenshots/thumbs/character_001.jpg"
+      },
+      "submitted_by": "Me",
+      "submitted_at": "2026-12-22T11:42:28.229181+00:00",
+      "downloads": 0,
+      "likes": 0,
+      "level": 9,
+      "class": "Knight",
+      "body_type": "Type B",
+      "stats": {
+        "vigor": 12,
+        "attunement": 10,
+        "endurance": 11,
+        "vitality": 15,
+        "strength": 13,
+        "dexterity": 12,
+        "intelligence": 9,
+        "faith": 9,
+        "luck": 7
+      },
+      "ng_plus": 0,
+      "playtime": "0h 21m",
+      "playtime_seconds": 1277,
+      "mods": []
     }
   ],
-  "last_updated": "2026-12-08T23:51:41.749338+00:00",
+  "last_updated": "2026-12-22T11:42:28.229200+00:00",
   "official": [
     {
       "id": "character_9000",
